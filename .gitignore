@@ -1,0 +1,51 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Distribution / packaging
+.Python
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Tests / type checkers
+.pytest_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+
+# Secrets — never commit
+.env
+.env.*
+*.pem
+
+# ML / data — keep large files local
+data/raw/
+data/processed/
+outputs/
+models/
+*.pkl
+*.joblib
+*.h5
+*.parquet
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini

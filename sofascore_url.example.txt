@@ -1,0 +1,4 @@
+# Copy this file to: data/raw/sofascore_url.txt
+# Then paste ONE URL from Chrome Network tab (players?page=...)
+
+https://www.sofascore.com/api/v1/fantasy/round/XXXX/players?page=1&sortParam=form&sortOrder=DESC
